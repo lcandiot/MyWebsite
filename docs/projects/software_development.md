@@ -8,12 +8,12 @@ On this page, I list the software projects I contribute to or develop myself. Mo
 
 Ymir is in early development. It already handles heat diffusion, mantle and hydrothermal convection, shear zones forming by thermal softening, and reaction fronts, and each problem is checked against an exact solution or a published benchmark.
 
-The first movie follows a reaction front through rock. Silica-bearing fluid enters a 2 cm cube of serpentinite from below and turns it into talc. The fluid moves fastest along a network of thin veins, so talc fingers climb the veins, branch and join, and reach the top after about 25 years, while the rock in between reacts later.
+The first movie follows a reaction front through rock. Silica-bearing fluid enters a 2 cm cube of serpentinite from below and turns it into talc. The fluid moves fastest along a network of thin veins, so talc fingers climb the veins, branch and join, and reach the top after about 25 years, while the rock in between reacts later. The model follows the reaction-front theory of [Khakimova et al., 2026](https://doi.org/10.5194/egusphere-2026-4987 "Khakimova et al., 2026, EGUsphere preprint") and uses their thermodynamic table for serpentinite and talc.
 
 <figure class="plot">
   <video src="/projects/software_dev/ymir_steatization_3d.mp4" autoplay muted loop playsinline controls aria-label="3D simulation: talc fingers climbing a network of veins in serpentinite"></video>
   <figcaption>
-    <strong>Movie</strong> Steatization of a veined serpentinite. Left: share of talc in the rock; right: silica in the pore fluid.
+    <strong>Movie</strong> Talc formation in a veined serpentinite. Left: share of talc in the rock; right: silica in the pore fluid.
   </figcaption>
 </figure>
 
@@ -51,4 +51,12 @@ The animation below shows one of my *MDOODZ* simulations: the evolution of the E
     <strong>Movie</strong> 2D thermo-mechanical <em>MDOODZ</em> model of the Alpine cycle, from rifting to collision.
   </figcaption>
 </figure>
+
+## References
+
+<div class="references">
+
+1. Khakimova, L., Schmalholz, S. M., and Podladchikov, Y. Y.: A unified explicit formula for temperature-, pressure-, and composition-driven reaction-front propagation, EGUsphere [preprint], https://doi.org/10.5194/egusphere-2026-4987, 2026.
+
+</div>
 
