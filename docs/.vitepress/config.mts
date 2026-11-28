@@ -11,6 +11,7 @@ export default defineConfig({
     ['link', { rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=Inter:wght@200;400;500;600;700&display=swap' }]
   ],
   themeConfig: {
+    aside: false, // no "On this page" column: content uses the full width like the home page
     nav: [
       { text: 'Home', link: '/' },
       { text: 'Research', link: '/projects/geoscientific_research' },

@@ -29,13 +29,6 @@ const href = (link: string) => (/^https?:\/\//.test(link) ? link : withBase(link
       </div>
     </section>
 
-    <section class="wrap figure-wrap">
-      <figure class="fig">
-        <video :src="withBase('/home/mantle_convection_3d.mp4')" autoplay muted loop playsinline controls aria-label="3D simulation of mantle convection: hot plumes rise from the core-mantle boundary while cold material sinks from the surface"></video>
-        <figcaption><strong>Movie</strong> A convecting mantle. Hot plumes rise and cold sheets sink over 236 million years in a 3D model run with YmirForge.jl, my not-yet-published Julia package for dimension- and backend-agnostic HPC simulations.</figcaption>
-      </figure>
-    </section>
-
     <section id="about">
       <div class="wrap about">
         <img class="portrait" :src="withBase('/home/profile_stahlgiesserei.jpg')" alt="Portrait of Lorenzo Candioti" />
@@ -48,21 +41,21 @@ const href = (link: string) => (/^https?:\/\//.test(link) ? link : withBase(link
 
     <section id="work" class="wrap section">
       <p class="eyebrow">02 — Work</p>
-      <h2>Research &amp; <em>software</em></h2>
+      <h2>Software &amp; <em>research</em></h2>
       <div class="cards">
+        <div class="card">
+          <video :src="withBase('/home/mantle_convection_3d.mp4')" autoplay muted loop playsinline controls aria-label="3D simulation in YmirForge.jl: mantle convection with hot plumes rising from the core-mantle boundary while cold sheets sink from the surface"></video>
+          <h3>Software development</h3>
+          <p>YmirForge.jl is my not-yet-published Julia package for dimension- and backend-agnostic HPC simulations: one code runs in 2D and 3D, on CPUs and GPUs. It covers heat diffusion, mantle and hydrothermal convection, shear zones and reaction fronts, and every problem is checked against an exact solution or a published benchmark. It is set to become the flagship software behind all my projects.</p>
+          <p>I also contribute to MDOODZ, a C library for geodynamic modelling that I used during my PhD to simulate the formation of the European Alps.</p>
+          <a class="more" :href="withBase('/projects/software_development')">See the software →</a>
+        </div>
         <div class="card">
           <img :src="withBase('/projects/software_dev/ymir_steatization_still.png')" alt="3D simulation: talc fingers climbing a network of veins in serpentinite as silica-bearing fluid reacts with the rock" />
           <h3>Geoscientific research</h3>
           <p>I study how the Earth's interior works: how plates begin to sink, how mountain belts like the Alps form, and how fluids react with rock deep below the surface. Today my focus is reactive fluid flow, the way fluids move through rock and transform it as they go.</p>
           <p>During my PhD, 2D thermo-mechanical models showed that buoyancy forces, often underestimated, shape mountain belts as much as the push of the plates. More recently, I trained neural networks that predict rock and melt properties about 3000 times faster than conventional thermodynamic solvers, with errors below 1 wt.%.</p>
           <a class="more" :href="withBase('/projects/geoscientific_research')">Read the research →</a>
-        </div>
-        <div class="card">
-          <img :src="withBase('/projects/software_dev/ymir_mantle_still.png')" alt="3D simulation in YmirForge.jl: mantle convection with hot plumes rising and a network of cold sheets sinking" />
-          <h3>Software development</h3>
-          <p>YmirForge.jl is my not-yet-published Julia package for dimension- and backend-agnostic HPC simulations: one code runs in 2D and 3D, on CPUs and GPUs. It covers heat diffusion, mantle and hydrothermal convection, shear zones and reaction fronts, and every problem is checked against an exact solution or a published benchmark.</p>
-          <p>I also contribute to MDOODZ, a C library for geodynamic modelling that I used during my PhD to simulate the formation of the European Alps.</p>
-          <a class="more" :href="withBase('/projects/software_development')">See the software →</a>
         </div>
       </div>
     </section>
@@ -134,11 +127,6 @@ const href = (link: string) => (/^https?:\/\//.test(link) ? link : withBase(link
 .hero h1 { font-size: clamp(48px, 7.5vw, 88px); line-height: 1.02; font-weight: 700; letter-spacing: -0.04em; }
 .hero h1 em { color: var(--accent); }
 
-/* Figure */
-.figure-wrap { padding-bottom: 112px; }
-.fig { margin: 0; display: flex; border: 1px solid var(--line); border-radius: 20px; padding: clamp(24px, 4vw, 48px); flex-direction: column; gap: 20px; align-items: center; }
-.fig video { width: 100%; max-width: 1000px; height: auto; display: block; border-radius: 12px; }
-.fig figcaption { max-width: 680px; text-align: center; font-size: 18px; line-height: 1.55; margin: 0; }
 
 /* About */
 /* Portrait floats so the text can flow around it; stacked on phones */
@@ -151,9 +139,10 @@ const href = (link: string) => (/^https?:\/\//.test(link) ? link : withBase(link
 }
 
 /* Work */
-.cards { display: flex; flex-wrap: wrap; gap: 24px; margin-top: 48px; }
-.card { flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 12px; }
+.cards { display: flex; flex-direction: column; gap: 72px; margin-top: 48px; }
+.card { min-width: 0; display: flex; flex-direction: column; gap: 12px; }
 .card img { width: 100%; aspect-ratio: 16 / 10; object-fit: contain; display: block; margin-bottom: 12px; mix-blend-mode: multiply; }
+.card video { width: 100%; height: auto; display: block; border-radius: 12px; margin-bottom: 12px; }
 .card h3 { font-size: 24px; font-weight: 600; letter-spacing: -0.02em; }
 .card p { font-size: 16px; line-height: 1.6; color: var(--muted); }
 .blend .more, .blend .more:visited { font-size: 14px; font-weight: 600; color: var(--accent); margin-top: 8px; align-self: flex-start; min-height: 44px; box-sizing: border-box; padding: 0 20px; border: 1px solid var(--accent); border-radius: 8px; display: inline-flex; align-items: center; }

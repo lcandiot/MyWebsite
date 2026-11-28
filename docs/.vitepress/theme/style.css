@@ -42,6 +42,16 @@
   --vp-custom-block-info-code-bg: #f1ece4;
 }
 
+/* Content pages use the same width as the home page sections: full width up to 1116px of content */
+.VPDoc .container,
+.VPDoc .content-container,
+.VPDoc .content {
+  max-width: 1116px !important;
+}
+.VPDoc .container {
+  margin: 0 auto;
+}
+
 /* Links: rust, underlined on hover, no separate visited colour */
 a,
 a:visited {
@@ -87,9 +97,13 @@ figure video {
 }
 /* Plots have opaque white backgrounds; multiply lets the page colour show through.
    Mark a figure with class="plot" to opt in (not for photos). */
-figure.plot img,
-figure.plot video {
+figure.plot img {
   mix-blend-mode: multiply;
+}
+/* Compressed video stores white as off-white (#fafafa-#fdfdfd), which multiply leaves as a grey box.
+   darken keeps whichever is darker per channel, so any background lighter than the page becomes the page colour. */
+figure.plot video {
+  mix-blend-mode: darken;
 }
 
 /* Captions: bold "Figure"/"Movie" label, the rest in Inter Extra Light like the thin heading words */

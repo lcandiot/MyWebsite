@@ -25,6 +25,7 @@ Pushing to `main` deploys: `.github/workflows/deploy.yml` builds and publishes `
 ## Gotchas
 
 - The site lives under `base: '/MyWebsite/'`. In Markdown, use root paths without `public` (`/blog/foo.png`) and VitePress adds the base. In Vue, wrap every internal link and asset path in `withBase()`.
+- Every page uses the same content width: full width up to 1116px (home sections via `.wrap`, content pages via the `.VPDoc` override in `style.css`). The "On this page" outline is off (`aside: false`).
 - No page has a sidebar. A new blog post must be added to `docs/blog/index.md` and usually to `recent:` in `docs/index.md`.
 - No divider lines between sections: `style.css` removes VitePress's line above `##` and hides `<hr>`. Don't add `---` separators.
 - Dark mode is off (`appearance: false`). Leftover `html.dark` rules in `style.css` are inert.
@@ -40,6 +41,7 @@ The current look ("blend") comes from the design canvas *Website face lift – h
 - Section eyebrows are numbered: "01 — About", "02 — Work", …
 - Plots and simulation figures go in `<figure class="plot">`, which blends their white background into the page (`mix-blend-mode: multiply`). Photos and screenshots stay plain `<figure>`.
 - Animations are MP4, not GIF (GIFs are ~10-40x larger). Convert with `ffmpeg -i in.gif -vf "crop=trunc(iw/2)*2:trunc(ih/2)*2,format=yuv420p" -c:v libx264 -crf 22 -preset slow -movflags +faststart -an out.mp4` and embed as `<video autoplay muted loop playsinline controls aria-label="…">`.
+- Plot videos in `<figure class="plot">` use `mix-blend-mode: darken` (images use multiply), because compressed video stores white as off-white. Don't encode videos in full colour range (`yuvj420p`, `-color_range pc`): browsers render it wrong.
 - Captions: `<figcaption><strong>Figure</strong> …` or `<strong>Movie</strong> …`, no inline styles. The global `figcaption` rule sets the rest in Inter Extra Light (200) and keeps the label bold.
 - No periods in headings (h1–h6, Markdown `#` headings). Question marks are fine.
 - Headings and page titles in sentence case ("Software development", not "Software Development").
