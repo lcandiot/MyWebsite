@@ -1,8 +1,8 @@
-# 🌍 Geoscience projects
+# Geoscientific research
 
 Welcome to a brief selection of research projects I’ve led in the domain of Geosciences. This list isn’t exhaustive — it includes only articles where I’m the first author. Follow me on <a href="https://www.researchgate.net/profile/Lorenzo-Candioti">ResearchGate</a> for updates on my scientific work!
 
-## Validating Thermodynamic Models of Arc-Magma Differentiation and Training Neural Networks for Rapid Thermodynamic Property Inference (2026)
+## Validating thermodynamic models of arc-magma differentiation and training neural networks for rapid thermodynamic property inference (2026)
 
 In this article, I tackle one of the biggest computational hurdles in reactive transport modelling: the sheer slowness of traditional Gibbs Free Energy Minimization (GFEM). Because calculating mineral phases is often orders of magnitude slower than solving for physics like fluid flow, it creates a massive bottleneck for researchers.
 
@@ -15,16 +15,16 @@ Accelerating geochemical computations brings us one step closer to more realisti
 :::
 
 ::: warning Details
-🔧 **Tech:** Julia language, Lux.jl, MLP surrogate models, GFEM
+**Tech:** Julia language, Lux.jl, MLP surrogate models, GFEM
 
-🏢 **Context:** Postdoc @ ETH Zürich
+**Context:** Postdoc at ETH Zürich
 
-📄 **Article:** [Candioti et al., 2026, Geochemistry, Geophysics, Geosystems](https://doi.org/10.1029/2025GC012766 "Candioti et al., 2026, Gcubed")
+**Article:** [Candioti et al., 2026, Geochemistry, Geophysics, Geosystems](https://doi.org/10.1029/2025GC012766 "Candioti et al., 2026, Gcubed")
 :::
 
-<figure>
+<figure class="plot">
   <img
-    src="/projects/geoscientific_research/Candioti_et_al_2026_surrogateAccuracy.pdf"
+    src="/projects/geoscientific_research/Candioti_et_al_2026_surrogateAccuracy.png"
     alt="Surrogate model accuracy"
   />
   <figcaption>
@@ -43,14 +43,14 @@ Understanding the mechanical thresholds for subduction helps explain how converg
 :::
 
 ::: warning Details
-🔧 **Tech:** C, Finite Difference, MATLAB, OpenMP
+**Tech:** C, Finite Difference, MATLAB, OpenMP
 
-🏢 **Context:** PhD @ Université de Lausanne
+**Context:** PhD at Université de Lausanne
 
-📄 **Article:** [Candioti et al., 2022, Frontiers in Earth Sciences](https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2022.785418/full "Candioti et al., 2022, Frontiers")
+**Article:** [Candioti et al., 2022, Frontiers in Earth Sciences](https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2022.785418/full "Candioti et al., 2022, Frontiers")
 :::
 
-<figure>
+<figure class="plot">
   <img
     src="/projects/geoscientific_research/Candioti_et_al_2022_forces.png"
     alt="Horizontal forces"
@@ -69,20 +69,20 @@ This work helps clarify how internal buoyancy forces—often underestimated—pl
 :::
 
 ::: warning Details
-🔧 **Tech:** C, Finite Difference, MATLAB, OpenMP
+**Tech:** C, Finite Difference, MATLAB, OpenMP
 
-🏢 **Context:** PhD @ Université de Lausanne
+**Context:** PhD at Université de Lausanne
 
-📄 **Article:** [Candioti et al., 2021, EGU Solid Earth](https://se.copernicus.org/articles/12/1749/2021/ "Candioti et al., 2021, EGU SE")
+**Article:** [Candioti et al., 2021, EGU Solid Earth](https://se.copernicus.org/articles/12/1749/2021/ "Candioti et al., 2021, EGU SE")
 :::
 
-<figure>
+<figure class="plot">
   <img
     src="/projects/geoscientific_research/Candioti_et_al_2021_buoyancy.png"
     alt="Buoyancy vs shear"
   />
   <figcaption>
-    <strong> Figure </strong> How the magnitude and balance of buoyancy and shear force during the formation impacts on the the geometry of the mountain belts (taken from Candioti et al., 2021).
+    <strong> Figure </strong> How the magnitude and balance of buoyancy and shear force during the formation impacts on the geometry of the mountain belts (taken from Candioti et al., 2021).
   </figcaption>
 </figure>
 
@@ -101,15 +101,15 @@ Before modelling the full tectonic cycle, we made sure that our model accurately
 :::
 
 ::: warning Details
-🔧 **Tech:** C, Finite Difference, MATLAB, OpenMP
+**Tech:** C, Finite Difference, MATLAB, OpenMP
 
-🏢 **Context:** PhD @ Université de Lausanne
+**Context:** PhD at Université de Lausanne
 
-📄 **Article:** [Candioti et al., 2020, EGU Solid Earth](https://se.copernicus.org/articles/11/2327/2020/ "Candioti et al., 2020, EGU SE")
+**Article:** [Candioti et al., 2020, EGU Solid Earth](https://se.copernicus.org/articles/11/2327/2020/ "Candioti et al., 2020, EGU SE")
 :::
 
 
-<figure>
+<figure class="plot">
   <img
     src="/projects/geoscientific_research/Candioti_et_al_2020_benchmark.png"
     alt="Convection benchmark"

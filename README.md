@@ -5,10 +5,10 @@ This is the source code for my personal website, built using [VitePress](https:/
 👉 <a href="https://www.linkedin.com/in/lorenzocandioti/" target="_blank">My LinkedIn profile</a>
 
 ## 🚀 Development
-This is just one way to organise the website content. I find it quite convenient and I created some customised solutions, for example, displaying the features and a news area next to each other on the home page with the help of an additional `.vue` file instead of modifying the template too much. You can check that solution out [here](/docs/.vitepress/theme/assets/FeaturesAndNews.vue).
+This is just one way to organise the website content. I find it quite convenient and I created some customised solutions, for example, the home page is a single Vue component fed by the front-matter of `docs/index.md` instead of the default VitePress hero. You can check that solution out [here](/docs/.vitepress/theme/Home.vue).
 
 ### Local build
-To build the site locally, clone this repo, `cd` into the `/docs` directory and run
+To build the site locally, clone this repo, run `npm install` in its root folder and then run
 
 ```bash
 npm run docs:dev

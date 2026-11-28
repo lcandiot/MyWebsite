@@ -1,35 +1,26 @@
-# 📬 Impressum
+# Contact
 
-## Contact Me
+## Get in touch
 
-I’m always happy to connect, exchange ideas, and explore new collaborations — feel free to reach out in whatever way works best for you.
+I'm always happy to connect, exchange ideas and explore new collaborations. Feel free to reach out in whatever way works best for you.
 
-<div style="display: flex; max-width: 100%; align-items: right; gap: 2rem; margin-top: 2rem; flex-wrap: wrap;">
- 
- <!-- Description -->
-<div style="flex: 1; min-width: 400px;">
+<div class="contact-card">
+<div>
 
-<p style="font-size: 1.1rem; margin-bottom: 0.5rem;">
-<strong>Dr. Lorenzo Candioti</strong><br>
-Simulation • Science • Software
-</p>
+**Dr. Lorenzo Candioti**<br>
+Computational geoscientist · Université de Lausanne
 
-<p style="margin-top: 0.8rem;">
-📧 <a href="mailto:lorenzo.candioti@bluewin.ch">Send me a mail: lorenzo.candioti@bluewin.com</a><br>
-💼 <a href="https://www.linkedin.com/in/lorenzocandioti/" target="_blank">Check out my LinkedIn profile</a><br>
-💻 <a href="https://github.com/lcandiot" target="_blank">Browse through my software</a>
-</p>
+<a href="mailto:lorenzo.candioti@bluewin.ch">Send me an email: lorenzo.candioti@bluewin.ch</a><br>
+<a href="https://www.linkedin.com/in/lorenzocandioti/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a><br>
+<a href="https://www.researchgate.net/profile/Lorenzo-Candioti" target="_blank" rel="noopener noreferrer">Follow my research on ResearchGate</a><br>
+<a href="https://github.com/lcandiot" target="_blank" rel="noopener noreferrer">Browse my code on GitHub</a>
 
 </div>
- <!-- Profile Picture -->
-<img src="/contact/profile.png" 
-     alt="Lorenzo Candioti"
-     style="width: 200px; max-width: 100%; border-radius: 50%; display: block; margin: 0 auto; box-shadow: 0 8px 16px rgba(0,0,0,0.1);" />
-
+<img class="contact-photo" src="/contact/profile.png" alt="Lorenzo Candioti" />
 </div>
 
 ## Publications
 
 Below you can find a list of my publications available for download.
 
-[📋 View my publications and conference contributions](/files/PublicationList_LGC.pdf "PublicationList_LGC.pdf")
+[View my publications and conference contributions](/files/PublicationList_LGC.pdf "PublicationList_LGC.pdf")

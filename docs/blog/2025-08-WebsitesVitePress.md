@@ -1,4 +1,4 @@
-# 🚀 Building My Personal Website with VitePress and ChatGPT
+# Building my personal website with VitePress and ChatGPT
 
 This summer, I decided to finally build my own website.
 My goal was simple: create a landing page where people interested in working with me could get an authentic first impression.
@@ -8,19 +8,18 @@ I wanted it to:
 * Be aesthetic, minimal, and easy to implement
 * Reflect my personality, passion, and profession — without taking up my entire vacation
 
-<figure style="margin: 3rem 0; text-align: center;">
+<figure>
   <img
     src="/blog/2025-08-WebsitesVitePress.png"
     alt="WebsiteEditing"
-    style="max-width: 100%; height: auto; border-radius: 6px;"
   />
-  <figcaption style="margin-top: 0.75rem; font-size: 0.9rem; color: #666;">
+  <figcaption>
     <strong> Figure </strong> VS Code snippet showing the website working tree and markdown files.
   </figcaption>
 </figure>
 
 
-### Why I Chose VitePress
+## Why I chose VitePress
 
 As someone familiar with Markdown and GitHub, [VitePress](https://vitepress.dev "https://vitepress.dev") was the natural choice.
 * It’s extremely lightweight and developer‑friendly
@@ -30,7 +29,7 @@ As someone familiar with Markdown and GitHub, [VitePress](https://vitepress.dev 
 I could focus on content instead of wrestling with complicated frameworks.
 
 
-### My Experience with ChatGPT as a Co‑Developer
+## My experience with ChatGPT as a co‑developer
 
 I’ve been using ChatGPT as a development sparring partner for a while now, and it still amazes me how much it accelerates my projects.
 
@@ -46,11 +45,9 @@ In many ways, working like this feels like pair programming with an AI:
 it challenges me to reflect on my choices, while giving me the confidence to move faster toward a polished result
 
 
-### Takeaway
+## Takeaway
 
 If you’re a developer looking for a fast and flexible way to launch a personal website, I can highly recommend VitePress.
 Pair it with a bit of AI guidance, and you can go from idea to live site in just a few sessions
-
----
 
 *Published: August 2025*
