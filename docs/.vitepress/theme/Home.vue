@@ -3,13 +3,10 @@ import { useData, withBase } from 'vitepress'
 
 const { frontmatter } = useData()
 
-// "Recent" list comes from index.md front-matter so new items need no Vue edits
-const recent = (frontmatter.value.recent ?? []) as Array<{
-  date: string
-  kind: string
-  title: string
-  link: string
-}>
+// Both lists come from index.md front-matter so new items need no Vue edits
+type Item = { date: string | number; kind: string; title: string; source?: string; link: string }
+const recent = (frontmatter.value.recent ?? []) as Item[]
+const publications = (frontmatter.value.publications ?? []) as Item[]
 
 const href = (link: string) => (/^https?:\/\//.test(link) ? link : withBase(link))
 </script>
@@ -44,17 +41,20 @@ const href = (link: string) => (/^https?:\/\//.test(link) ? link : withBase(link
       <h2>Software &amp; <em>research</em></h2>
       <div class="cards">
         <div class="card">
-          <video :src="withBase('/home/mantle_convection_3d.mp4')" autoplay muted loop playsinline controls aria-label="3D simulation in YmirForge.jl: mantle convection with hot plumes rising from the core-mantle boundary while cold sheets sink from the surface"></video>
+          <figure>
+            <video :src="withBase('/home/mantle_convection_3d.mp4')" autoplay muted loop playsinline controls aria-label="3D simulation in YmirForge.jl: mantle convection with hot plumes rising from the core-mantle boundary while cold sheets sink from the surface"></video>
+            <figcaption><strong>Movie</strong> Mantle convection in YmirForge.jl. Resolution: 288 × 288 × 96 cells. Run time: about 4 hours* (MacBook M1 Pro, 16-core GPU). *Estimate from a single run, not an exact benchmark.</figcaption>
+          </figure>
           <h3>Software development</h3>
-          <p>YmirForge.jl is my not-yet-published Julia package for dimension- and backend-agnostic HPC simulations: one code runs in 2D and 3D, on CPUs and GPUs. It covers heat diffusion, mantle and hydrothermal convection, shear zones and reaction fronts, and every problem is checked against an exact solution or a published benchmark. It is set to become the flagship software behind all my projects.</p>
-          <p>I also contribute to MDOODZ, a C library for geodynamic modelling that I used during my PhD to simulate the formation of the European Alps.</p>
+          <p>YmirForge.jl is my not-yet-published Julia package for dimension- and backend-agnostic HPC simulations: one code runs in 2D and 3D, on CPUs and GPUs. It covers heat diffusion, mantle, hydrothermal and turbulent convection, shear zones and reaction fronts, and every problem is checked against an exact solution or a published benchmark. It is set to become the flagship software behind all my projects.</p>
+          <p>I also contribute to MDoodz, a C library for geodynamic modelling that I used during my PhD to simulate the formation of the European Alps.</p>
           <a class="more" :href="withBase('/projects/software_development')">See the software →</a>
         </div>
         <div class="card">
           <img :src="withBase('/projects/software_dev/ymir_steatization_still.png')" alt="3D simulation: talc fingers climbing a network of veins in serpentinite as silica-bearing fluid reacts with the rock" />
           <h3>Geoscientific research</h3>
           <p>I study how the Earth's interior works: how plates begin to sink, how mountain belts like the Alps form, and how fluids react with rock deep below the surface. Today my focus is reactive fluid flow, the way fluids move through rock and transform it as they go.</p>
-          <p>During my PhD, 2D thermo-mechanical models showed that buoyancy forces, often underestimated, shape mountain belts as much as the push of the plates. More recently, I trained neural networks that predict rock and melt properties about 3000 times faster than conventional thermodynamic solvers, with errors below 1 wt.%.</p>
+          <p>During my PhD, 2D thermo-mechanical models showed that buoyancy forces, often underestimated, can shape mountain belts as much as the push of the plates. More recently, I trained neural networks that predict rock and melt properties about 3000 times faster than conventional thermodynamic solvers, with errors below 1 wt.% for melt compositions.</p>
           <a class="more" :href="withBase('/projects/geoscientific_research')">Read the research →</a>
         </div>
       </div>
@@ -64,7 +64,7 @@ const href = (link: string) => (/^https?:\/\//.test(link) ? link : withBase(link
       <div class="wrap section recent">
         <div class="recent-head">
           <p class="eyebrow">03 — Recent</p>
-          <h2>Papers, releases <em>&amp; notes</em></h2>
+          <h2>Releases <em>&amp; notes</em></h2>
         </div>
         <div class="recent-list">
           <a v-for="(r, i) in recent" :key="i" class="row" :href="href(r.link)">
@@ -76,9 +76,24 @@ const href = (link: string) => (/^https?:\/\//.test(link) ? link : withBase(link
       </div>
     </section>
 
+    <section id="publications">
+      <div class="wrap section recent">
+        <div class="recent-head">
+          <p class="eyebrow">04 — Publications</p>
+          <h2>Articles <em>&amp; tech</em></h2>
+        </div>
+        <div class="recent-list">
+          <a v-for="p in publications" :key="p.link" class="row" :href="p.link">
+            <span class="row-meta">{{ p.date }} · {{ p.kind }}</span>
+            <span class="row-title">{{ p.title }}<span class="row-source">{{ p.source }}</span></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
     <section id="contact" class="dark">
       <div class="contact">
-        <p class="eyebrow">04 — Contact</p>
+        <p class="eyebrow">05 — Contact</p>
         <h2>Have an idea worth simulating?<br /><em>Let’s model it</em></h2>
         <p class="lede">Open to collaborations in science, data analysis, machine learning and engineering.</p>
         <div class="actions">
@@ -142,6 +157,7 @@ const href = (link: string) => (/^https?:\/\//.test(link) ? link : withBase(link
 .cards { display: flex; flex-direction: column; gap: 72px; margin-top: 48px; }
 .card { min-width: 0; display: flex; flex-direction: column; gap: 12px; }
 .card img { width: 100%; aspect-ratio: 16 / 10; object-fit: contain; display: block; margin-bottom: 12px; mix-blend-mode: multiply; }
+.card figure { display: block; margin: 0 0 12px; }
 .card video { width: 100%; height: auto; display: block; border-radius: 12px; margin-bottom: 12px; }
 .card h3 { font-size: 24px; font-weight: 600; letter-spacing: -0.02em; }
 .card p { font-size: 16px; line-height: 1.6; color: var(--muted); }
@@ -157,6 +173,7 @@ const href = (link: string) => (/^https?:\/\//.test(link) ? link : withBase(link
 .row:last-of-type { border-bottom: 1px solid var(--line); }
 .row-meta { flex: 0 0 130px; font-size: 13px; color: var(--meta); padding-top: 5px; }
 .row-title { flex: 1 1 340px; min-width: 0; font-size: 19px; font-weight: 500; line-height: 1.4; }
+.row-source { display: block; margin-top: 4px; font-size: 14px; font-weight: 400; color: var(--meta); }
 .all { margin-top: 16px !important; min-height: 44px; display: inline-flex; align-items: center; }
 
 /* Contact */

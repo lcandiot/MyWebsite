@@ -68,6 +68,10 @@ a:hover {
 .vp-doc hr {
   display: none;
 }
+/* A second h1 starts a new project: more space above than an h2 */
+.vp-doc h1:not(:first-child) {
+  margin-top: 96px;
+}
 
 /* Hide the anchor link icon (#) next to headings */
 .VPDoc h1:hover .header-anchor,
@@ -77,6 +81,13 @@ a:hover {
 .VPDoc h5:hover .header-anchor,
 .VPDoc h6:hover .header-anchor {
   display: none;
+}
+
+/* Exponents and indices: small, without pushing the lines apart */
+sup,
+sub {
+  font-size: 0.7em;
+  line-height: 0;
 }
 
 /* Images and figures */
@@ -94,6 +105,16 @@ figure video {
   width: 100%;
   height: auto;
   border-radius: 8px;
+}
+/* Taller than wide: narrower, so the whole figure fits on a screen */
+figure.portrait {
+  max-width: 640px;
+}
+/* Two figures next to each other, stacked on phones */
+.side-by-side {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr));
+  gap: 0 2rem;
 }
 /* Plots have opaque white backgrounds; multiply lets the page colour show through.
    Mark a figure with class="plot" to opt in (not for photos). */
@@ -119,7 +140,8 @@ figcaption strong {
   font-weight: 700;
 }
 
-/* Reference list on the Research page */
+/* Reference lists and footnotes */
+.footnote,
 .references li {
   font-size: 0.75rem;
   line-height: 1.4;

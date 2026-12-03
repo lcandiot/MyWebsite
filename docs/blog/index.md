@@ -11,7 +11,7 @@ I share research insights, coding projects, and occasional thoughts on geoscienc
   <div style="flex: 1; min-width: 250px;">
     <p><em>October 2025 - 6 min read</em></p>
     <p>
-        In this post, I share how I developed my first <i>Smooth Particle Hydrodynamics</i> (SPH) model and how it got me thinking about the role geoscientists play in our society.
+        In this post, I share how I developed my first <i>Smoothed Particle Hydrodynamics</i> (SPH) model and how it got me thinking about the role geoscientists play in our society.
     </p>
     <p>
       <a href="./2025-10-SPHGeodynamics">
@@ -29,7 +29,7 @@ I share research insights, coding projects, and occasional thoughts on geoscienc
 
 </div>
 
-## Building my personal website with VitePress and ChatGPT
+## Building my personal website with VitePress
 <div style="display: flex; align-items: center; gap: 2rem; flex-wrap: wrap; margin: 2rem 0;">
 
   <!-- Image first -->

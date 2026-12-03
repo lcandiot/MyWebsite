@@ -1,4 +1,4 @@
-# Building my personal website with VitePress and ChatGPT
+# Building my personal website with VitePress
 
 This summer, I decided to finally build my own website.
 My goal was simple: create a landing page where people interested in working with me could get an authentic first impression.
@@ -42,12 +42,12 @@ This approach doesn’t just save time — it keeps me in the creative flow.
 I can focus on what I actually want to build, while ChatGPT takes care of the small obstacles that usually slow things down.
 
 In many ways, working like this feels like pair programming with an AI:
-it challenges me to reflect on my choices, while giving me the confidence to move faster toward a polished result
+it challenges me to reflect on my choices, while giving me the confidence to move faster toward a polished result.
 
 
 ## Takeaway
 
 If you’re a developer looking for a fast and flexible way to launch a personal website, I can highly recommend VitePress.
-Pair it with a bit of AI guidance, and you can go from idea to live site in just a few sessions
+Pair it with a bit of AI guidance, and you can go from idea to live site in just a few sessions.
 
 *Published: August 2025*

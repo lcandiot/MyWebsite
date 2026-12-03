@@ -18,7 +18,7 @@ Pushing to `main` deploys: `.github/workflows/deploy.yml` builds and publishes `
   - `Layout.vue`: wraps the default layout and adds the site-wide dark footer (GitHub, LinkedIn, ResearchGate).
   - `Home.vue`: the whole home page. All its styles are scoped inside the component.
   - `style.css`: global palette (`--vp-c-*` overrides), fonts, figure/img defaults.
-- `docs/index.md`: `layout: page` and mounts `<Home />`. Its front-matter `recent:` list feeds the home page "Recent" section.
+- `docs/index.md`: `layout: page` and mounts `<Home />`. Its front-matter lists feed the home page: `recent:` the "Releases & notes" section, `publications:` the "Articles & tech" section (everything with a DOI, strictly newest first).
 - `docs/projects/`, `docs/blog/`, `docs/contact/`: content pages in Markdown with inline HTML.
 - `docs/public/`: static assets, mirrored by section (`home/`, `blog/`, `projects/...`).
 
