@@ -74,6 +74,19 @@ Why turbulence? Because the young rocky planets probably went through magma ocea
 </figure>
 </div>
 
+The same principle holds for the other problems Ymir solves. The table shows a selection of the 1D and 2D tests, each on the finest grid I ran.
+
+| What is tested | Compared with | Agreement |
+|---|---|---|
+| Heat diffusion | Exact solution | Temperature within 0.006% of the peak |
+| Hydrothermal convection | [Caltagirone, 1975](https://doi.org/10.1017/S0022112075003345 "Caltagirone, 1975, Journal of Fluid Mechanics") | Heat transport within 0.2% |
+| Mantle convection | [Blankenbach et al., 1989](https://doi.org/10.1111/j.1365-246X.1989.tb05511.x "Blankenbach et al., 1989, Geophysical Journal International"), cases 1a–1c | Heat transport and mean flow speed within 0.5% |
+| Convection with inertia | [De Vahl Davis and Jones, 1983](https://doi.org/10.1002/fld.1650030304 "De Vahl Davis and Jones, 1983, International Journal for Numerical Methods in Fluids") | Heat transport within 0.4% |
+| Turbulent convection | [Zhang et al., 2017](https://doi.org/10.1017/jfm.2017.19 "Zhang et al., 2017, Journal of Fluid Mechanics") | Heat transport within 0.3% |
+| Shear zone formed by thermal softening | [Duretz et al., 2019](https://doi.org/10.1093/gji/ggy434 "Duretz et al., 2019, Geophysical Journal International"), Fig. 4 | Temperature and peak strain rate match as closely as the figure can be read |
+| Reaction front | Exact solution (Stefan problem) | Front position within 0.04% |
+| Serpentinite turning into talc | [Khakimova et al., 2026](https://doi.org/10.5194/egusphere-2026-4987 "Khakimova et al., 2026, EGUsphere preprint"), corrected front law | Front position within 0.9% |
+
 <p class="footnote">* Run times are estimates from single runs, not exact benchmarks. Time the computer spent asleep is not counted, and compilation may come on top.</p>
 
 ::: warning Details
@@ -117,18 +130,22 @@ My latest contribution brings this behaviour to *MDoodz*. Following the approach
 <div class="references">
 
 1. Bessat, A., Pilet, S., Podladchikov, Y. Y., and Schmalholz, S. M.: Melt migration and chemical differentiation by reactive porosity waves, Geochemistry, Geophysics, Geosystems, 23, e2021GC009963, https://doi.org/10.1029/2021GC009963, 2022.
-2. Candioti, L. G., Schmalholz, S. M., and Duretz, T.: Impact of upper mantle convection on lithosphere hyperextension and subsequent horizontally forced subduction initiation, Solid Earth, 11, 2327–2357, https://doi.org/10.5194/se-11-2327-2020, 2020.
-3. Candioti, L. G., Duretz, T., Moulas, E., and Schmalholz, S. M.: Buoyancy versus shear forces in building orogenic wedges, Solid Earth, 12, 1749–1775, https://doi.org/10.5194/se-12-1749-2021, 2021.
-4. Duretz, T., Kulakov, R., Candioti, L., Thielmann, M., Halter, W., and further contributors: MDOODZ7.0: Lithosphere deformation with anisotropy, version 1.1, Zenodo [software], https://doi.org/10.5281/zenodo.15181069, 2025.
-5. Elkins-Tanton, L. T.: Magma oceans in the inner solar system, Annual Review of Earth and Planetary Sciences, 40, 113–139, https://doi.org/10.1146/annurev-earth-042711-105503, 2012.
-6. Hirauchi, K., Yamamoto, Y., den Hartog, S. A. M., and Niemeijer, A. R.: The role of metasomatic alteration on frictional properties of subduction thrusts: An example from a serpentinite body in the Franciscan Complex, California, Earth and Planetary Science Letters, 531, 115967, https://doi.org/10.1016/j.epsl.2019.115967, 2020.
-7. Khakimova, L., Schmalholz, S. M., and Podladchikov, Y. Y.: A unified explicit formula for temperature-, pressure-, and composition-driven reaction-front propagation, EGUsphere [preprint], https://doi.org/10.5194/egusphere-2026-4987, 2026.
-8. Kiss, D., Moulas, E., Kaus, B. J. P., and Spang, A.: Decompression and fracturing caused by magmatically induced thermal stresses, Journal of Geophysical Research: Solid Earth, 128, e2022JB025341, https://doi.org/10.1029/2022JB025341, 2023.
-9. Popov, A. A., Berlie, N., and Kaus, B. J. P.: A dilatant visco-elasto-viscoplasticity model with globally continuous tensile cap: stable two-field mixed formulation, Geoscientific Model Development, 18, 7035–7058, https://doi.org/10.5194/gmd-18-7035-2025, 2025.
-10. Räss, L., Simon, N. S. C., and Podladchikov, Y. Y.: Spontaneous formation of fluid escape pipes from subsurface reservoirs, Scientific Reports, 8, 11116, https://doi.org/10.1038/s41598-018-29485-5, 2018.
-11. Räss, L., Duretz, T., and Podladchikov, Y. Y.: Resolving hydromechanical coupling in two and three dimensions: spontaneous channelling of porous fluids owing to decompaction weakening, Geophysical Journal International, 218, 1591–1616, https://doi.org/10.1093/gji/ggz239, 2019.
-12. Scott, S., Driesner, T., and Weis, P.: Geologic controls on supercritical geothermal resources above magmatic intrusions, Nature Communications, 6, 7837, https://doi.org/10.1038/ncomms8837, 2015.
-13. Zhang, Y., Zhou, Q., and Sun, C.: Statistics of kinetic and thermal energy dissipation rates in two-dimensional turbulent Rayleigh–Bénard convection, Journal of Fluid Mechanics, 814, 165–184, https://doi.org/10.1017/jfm.2017.19, 2017.
+2. Blankenbach, B., Busse, F., Christensen, U., Cserepes, L., Gunkel, D., Hansen, U., Harder, H., Jarvis, G., Koch, M., Marquart, G., Moore, D., Olson, P., Schmeling, H., and Schnaubelt, T.: A benchmark comparison for mantle convection codes, Geophysical Journal International, 98, 23–38, https://doi.org/10.1111/j.1365-246X.1989.tb05511.x, 1989.
+3. Caltagirone, J. P.: Thermoconvective instabilities in a horizontal porous layer, Journal of Fluid Mechanics, 72, 269–287, https://doi.org/10.1017/S0022112075003345, 1975.
+4. Candioti, L. G., Schmalholz, S. M., and Duretz, T.: Impact of upper mantle convection on lithosphere hyperextension and subsequent horizontally forced subduction initiation, Solid Earth, 11, 2327–2357, https://doi.org/10.5194/se-11-2327-2020, 2020.
+5. Candioti, L. G., Duretz, T., Moulas, E., and Schmalholz, S. M.: Buoyancy versus shear forces in building orogenic wedges, Solid Earth, 12, 1749–1775, https://doi.org/10.5194/se-12-1749-2021, 2021.
+6. De Vahl Davis, G. and Jones, I. P.: Natural convection in a square cavity: A comparison exercise, International Journal for Numerical Methods in Fluids, 3, 227–248, https://doi.org/10.1002/fld.1650030304, 1983.
+7. Duretz, T., Kulakov, R., Candioti, L., Thielmann, M., Halter, W., and further contributors: MDOODZ7.0: Lithosphere deformation with anisotropy, version 1.1, Zenodo [software], https://doi.org/10.5281/zenodo.15181069, 2025.
+8. Duretz, T., Räss, L., Podladchikov, Y. Y., and Schmalholz, S. M.: Resolving thermomechanical coupling in two and three dimensions: spontaneous strain localization owing to shear heating, Geophysical Journal International, 216, 365–379, https://doi.org/10.1093/gji/ggy434, 2019.
+9. Elkins-Tanton, L. T.: Magma oceans in the inner solar system, Annual Review of Earth and Planetary Sciences, 40, 113–139, https://doi.org/10.1146/annurev-earth-042711-105503, 2012.
+10. Hirauchi, K., Yamamoto, Y., den Hartog, S. A. M., and Niemeijer, A. R.: The role of metasomatic alteration on frictional properties of subduction thrusts: An example from a serpentinite body in the Franciscan Complex, California, Earth and Planetary Science Letters, 531, 115967, https://doi.org/10.1016/j.epsl.2019.115967, 2020.
+11. Khakimova, L., Schmalholz, S. M., and Podladchikov, Y. Y.: A unified explicit formula for temperature-, pressure-, and composition-driven reaction-front propagation, EGUsphere [preprint], https://doi.org/10.5194/egusphere-2026-4987, 2026.
+12. Kiss, D., Moulas, E., Kaus, B. J. P., and Spang, A.: Decompression and fracturing caused by magmatically induced thermal stresses, Journal of Geophysical Research: Solid Earth, 128, e2022JB025341, https://doi.org/10.1029/2022JB025341, 2023.
+13. Popov, A. A., Berlie, N., and Kaus, B. J. P.: A dilatant visco-elasto-viscoplasticity model with globally continuous tensile cap: stable two-field mixed formulation, Geoscientific Model Development, 18, 7035–7058, https://doi.org/10.5194/gmd-18-7035-2025, 2025.
+14. Räss, L., Simon, N. S. C., and Podladchikov, Y. Y.: Spontaneous formation of fluid escape pipes from subsurface reservoirs, Scientific Reports, 8, 11116, https://doi.org/10.1038/s41598-018-29485-5, 2018.
+15. Räss, L., Duretz, T., and Podladchikov, Y. Y.: Resolving hydromechanical coupling in two and three dimensions: spontaneous channelling of porous fluids owing to decompaction weakening, Geophysical Journal International, 218, 1591–1616, https://doi.org/10.1093/gji/ggz239, 2019.
+16. Scott, S., Driesner, T., and Weis, P.: Geologic controls on supercritical geothermal resources above magmatic intrusions, Nature Communications, 6, 7837, https://doi.org/10.1038/ncomms8837, 2015.
+17. Zhang, Y., Zhou, Q., and Sun, C.: Statistics of kinetic and thermal energy dissipation rates in two-dimensional turbulent Rayleigh–Bénard convection, Journal of Fluid Mechanics, 814, 165–184, https://doi.org/10.1017/jfm.2017.19, 2017.
 
 </div>
 
