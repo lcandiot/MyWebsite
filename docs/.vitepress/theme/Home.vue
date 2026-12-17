@@ -51,7 +51,7 @@ const href = (link: string) => (/^https?:\/\//.test(link) ? link : withBase(link
           <a class="more" :href="withBase('/projects/software_development')">See the software →</a>
         </div>
         <div class="card">
-          <img :src="withBase('/projects/software_dev/ymir_steatization_still.png')" alt="3D simulation: talc fingers climbing a network of veins in serpentinite as silica-bearing fluid reacts with the rock" />
+          <img :src="withBase('/projects/software_dev/ymir_veins_15yr.png')" alt="3D simulation: talc fingers climbing a network of veins in serpentinite as silica-bearing fluid reacts with the rock" />
           <h3>Geoscientific research</h3>
           <p>I study how the Earth's interior works: how plates begin to sink, how mountain belts like the Alps form, and how fluids react with rock deep below the surface. Today my focus is reactive fluid flow, the way fluids move through rock and transform it as they go.</p>
           <p>During my PhD, 2D thermo-mechanical models showed that buoyancy forces, often underestimated, can shape mountain belts as much as the push of the plates. More recently, I trained neural networks that predict rock and melt properties about 3000 times faster than conventional thermodynamic solvers, with errors below 1 wt.% for melt compositions.</p>
